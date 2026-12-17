@@ -1,0 +1,8 @@
+# cyber-guild/recipes
+*.tar.gz
+.env
+coverage/
+Thumbs.db
+dist/
+.vscode/
+.env.*.local
